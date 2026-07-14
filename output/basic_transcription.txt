@@ -1,0 +1,1 @@
+Good morning. This is the project meeting about Open A I Wisper. Sara will review audio chunking in Python. Mitchell will verify time stamps for every transcription segment. David will export the final transcript as text, Jason, and S R T files. We will compare prompted and unprompted transcription results. The meeting is now complete.

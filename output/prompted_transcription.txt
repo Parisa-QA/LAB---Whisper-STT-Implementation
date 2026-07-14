@@ -1,0 +1,1 @@
+Good morning. This is the project meeting about OpenAI Whisper. Sarah will review audio chunking in Python. Michael will verify timestamps for every transcription segment. David will export the final transcript as text, JSON, and SRT files. We will compare prompted and unprompted transcription results. The meeting is now complete.

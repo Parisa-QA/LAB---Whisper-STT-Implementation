@@ -1,0 +1,13 @@
+Whisper STT Implementation Lab – Brief Report
+
+1. Differences Between Prompted and Unprompted Transcriptions
+The prompted transcription preserved the technical terms and participant names more accurately. In the sample comparison, the prompt helped retain “OpenAI Whisper,” “Sarah,” “Michael,” “JSON,” and “SRT.” The unprompted version contained substitutions such as “Open A I Wisper,” “Sara,” “Mitchell,” and “Jason.” This shows that a concise context prompt can improve recognition of names, abbreviations, and domain-specific vocabulary.
+
+2. Benefits of Chunking for Long Audio
+Chunking keeps each uploaded audio file within the API file-size limit and makes long recordings easier to process sequentially. It also allows failed chunks to be retried without repeating the entire recording. The implementation stores the start time of every chunk and adds that offset to each returned segment timestamp, producing one continuous timeline.
+
+3. Challenges Faced
+The main challenges were preserving correct timestamps after splitting the audio, keeping chunk files in the correct order, and handling technical names consistently. FFmpeg must also be installed and available in the system PATH for pydub to read and export audio files.
+
+4. Recommendations for Improving Accuracy
+Use clear audio with limited background noise, specify the correct language, and provide a short prompt containing participant names, product names, abbreviations, and technical terms. Use chunks that remain below the upload-size limit, process them sequentially, and review low-confidence names and specialized terminology after transcription.

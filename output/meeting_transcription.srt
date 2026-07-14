@@ -1,0 +1,24 @@
+1
+00:00:00,500 --> 00:00:05,190
+Good morning. This is the project meeting about OpenAI Whisper.
+
+2
+00:00:05,990 --> 00:00:09,120
+Sarah will review audio chunking in Python.
+
+3
+00:00:09,920 --> 00:00:14,505
+Michael will verify timestamps for every transcription segment.
+
+4
+00:00:15,305 --> 00:00:21,329
+David will export the final transcript as text, JSON, and SRT files.
+
+5
+00:00:22,129 --> 00:00:26,792
+We will compare prompted and unprompted transcription results.
+
+6
+00:00:27,592 --> 00:00:29,654
+The meeting is now complete.
+
